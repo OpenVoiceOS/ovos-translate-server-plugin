@@ -103,8 +103,6 @@ check("entry points", sorted(r[:3] for r in rows("README.md", "| Entry point |")
 
 # configuration keys and defaults
 translator_keys, detector_keys = config_keys(TRANSLATOR), config_keys(DETECTOR)
-timeout = shown(CONSTANTS["_DEFAULT_TIMEOUT"])
-translator_keys["timeout"] = detector_keys["timeout"] = timeout
 source = sorted([k, "both" if k in detector_keys else "translation", v] for k, v in translator_keys.items())
 check("config keys", sorted(r[:3] for r in rows("README.md", "| Key |")), source)
 

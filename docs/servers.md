@@ -61,7 +61,7 @@ With a `host` list, the plugin tries the servers in the written order.
 | A different error, for example a refused connection | Writes the error to the log and tries the next server |
 | No server is left | Raises `RuntimeError` with the message `All OVOS Translate servers are down!` |
 
-A status 400 or 422 means that the request is wrong, for example an unsupported language. The error message has the status and the `detail` field of the reply, for example `400: Invalid target language: zz`.
+A status 400 or 422 means that the request is wrong, for example an unsupported language. The error message has the status and the `detail` field of the reply, for example `400: Invalid target language: zz`. When the reply has no `detail` field, the message has the reply body instead.
 
 `timeout` applies to each request. A `translate()` call with detection sends two requests to one server.
 

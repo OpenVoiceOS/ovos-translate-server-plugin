@@ -41,7 +41,7 @@ The base class of ovos-plugin-manager adds two methods for more than one text:
 - `translate_list(data, lang_tgt, lang_src="en")`
 - `translate_dict(data, lang_tgt, lang_src="en")`
 
-Each method translates each string of `data`, also in nested lists and dictionaries. It changes `data` and returns it. The source language is `en` when you give none.
+Each method translates each string value of `data`, also in nested lists and dictionaries. The keys of a dictionary stay as they are. Both methods change `data` and return it. The source language is `en` when you give none.
 
 ## OVOSLangDetectServer
 
