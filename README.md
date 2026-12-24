@@ -69,6 +69,8 @@ The text goes into the URL of a `GET` request, with these limits:
 - The plugin replaces each `/` in the text with `-`.
 - The plugin does not encode `?` or `#`. In a URL, `?` starts the query string and `#` starts the fragment. The server does not get these characters, or the text after them, as part of the text.
 
+See [issue #39](https://github.com/OpenVoiceOS/ovos-translate-server-plugin/issues/39).
+
 ## Example
 
 This example calls the two classes directly. It needs a server at the `host` address, and the server decides what each call returns.
@@ -87,7 +89,7 @@ translator = OVOSTranslateServer(config=config)
 print(translator.translate("olá mundo", target="en", source="pt"))
 ```
 
-Always give `target`. A call to `translate()` with no `target` raises `AttributeError`.
+Always give `target`. A call to `translate()` with no `target` raises `AttributeError`. See [issue #40](https://github.com/OpenVoiceOS/ovos-translate-server-plugin/issues/40).
 
 ## Documentation
 

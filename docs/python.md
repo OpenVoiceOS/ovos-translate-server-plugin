@@ -32,7 +32,7 @@ To create a class directly, give it `config`, the dictionary of its plugin secti
 | `get_servers()` | The list of server URLs for one call |
 
 - `text` is one string. Use `translate_list()` for a list.
-- `target` is necessary. A call with no `target` raises `AttributeError`.
+- `target` is necessary. A call with no `target` raises `AttributeError`. See [issue #40](https://github.com/OpenVoiceOS/ovos-translate-server-plugin/issues/40).
 - With no `source`, the plugin asks the server to detect the language. With `skip_detection`, the server does that inside the translation request.
 - `available_languages` is an empty set, because the plugin does not ask a server for its languages.
 
