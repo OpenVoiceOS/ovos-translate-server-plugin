@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.11a2](https://github.com/OpenVoiceOS/ovos-translate-server-plugin/tree/0.0.11a2) (2026-12-25)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-translate-server-plugin/compare/0.0.11a1...0.0.11a2)
+
+**Merged pull requests:**
+
+- docs: rewrite the README and add a docs folder [\#41](https://github.com/OpenVoiceOS/ovos-translate-server-plugin/pull/41) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.0.11a1](https://github.com/OpenVoiceOS/ovos-translate-server-plugin/tree/0.0.11a1) (2026-11-27)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-translate-server-plugin/compare/0.0.10a1...0.0.11a1)
